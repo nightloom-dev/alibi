@@ -1,0 +1,1633 @@
+{
+  "model": "claude-opus-5-6",
+  "recordedAt": "2027-01-01T22:54:53.504Z",
+  "inputHash": "0518219a66bb6ecb607f6666ba06b05e9ef2a3b4e0f7acc77556b547e036ed17",
+  "readings": {
+    "v1-a1": [
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "A cream sticker on the front of the grey case shows a solid black circle, and the printed clock reads cleanly as 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "A cream sticker on the front of the case shows a solid black circle, and the clock at the top right cleanly reads 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          130,
+          154
+        ],
+        "cue": "A cream sticker with a solid black circle is on the front of the case, and the clock at the top right cleanly reads 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The case front carries a cream sticker with a solid black circle, and the clean digits at the top right read 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          130,
+          154
+        ],
+        "cue": "A cream sticker with a solid black circle is on the front of the case, and the clean digits at the top right read 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "A cream sticker with a solid black circle is on the front of the case, and the clock at the top right cleanly reads 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          130,
+          154
+        ],
+        "cue": "A cream sticker on the front of the case shows a solid black circle, and the clean digits at the top right read 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "A cream sticker with a solid black circle is on the front of the case, and the clean digits at the top right read 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "A cream sticker with a solid black circle is on the front of the case, and the clock at the top right cleanly reads 16:02:10."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:10"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "circle",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "A cream sticker with a solid black circle is on the front of the case, and the clock at the top right clearly reads 16:02:10."
+      }
+    ],
+    "v1-a2": [
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clock at the top right reads 16:02:14 in clean digits."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clock at top right clearly reads 16:02:14."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          407,
+          130,
+          153
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clock at top right clearly reads 16:02:14."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "A cream sticker with four dark vertical stripes is on the front of the case, and the clean digits at the top right read 16:02:14."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clean digits at the top right read 16:02:14."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clock at the top right clearly reads 16:02:14."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clock at the top right reads 16:02:14 in clean digits."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clock at the top right clearly reads 16:02:14."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clock at top right clearly reads 16:02:14."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:02:14"
+        ],
+        "gate": null,
+        "flash": false,
+        "caseVisible": true,
+        "marking": "stripes",
+        "markingBox": [
+          518,
+          406,
+          131,
+          154
+        ],
+        "cue": "The cream sticker on the front of the case shows four dark vertical stripes, and the clock at top right clearly reads 16:02:14."
+      }
+    ],
+    "v1-b1": [
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The visible front, side and top of the grey case show no sticker, and the clock at the top right reads cleanly as 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The case's visible front, side and top show no sticker, only dark bands, latches and a handle; the clean overlay at top right reads 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The case's visible front, side and top show no sticker, only dark bands, latches and a handle; the printed clock reads cleanly as 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The visible front, side and top of the grey case show no sticker, and the clean digits at the top right read 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The visible front, side and top of the grey case show no sticker, and the clock at top right reads cleanly as 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The gray wheeled case shows no sticker on its visible front, side or top, and the clock at top right clearly reads 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows no sticker on its visible front, side or top, and the clock at the top right cleanly reads 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows no sticker on its visible front, side or top, and the clock at top right reads cleanly as 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The case's visible front, side and top show no sticker, only bands, latches and a handle; the clock at top right cleanly reads 16:02:23."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:23"
+        ],
+        "gate": "NORTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The case's visible front, side and top show no sticker, only dark bands, latches and a handle; the clock at top right clearly reads 16:02:23."
+      }
+    ],
+    "v1-b2": [
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows no sticker on its visible front, side or top, and the clock at top right cleanly reads 16:02:26."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows only latches, dark bands and a side handle with no sticker on its visible sides, and the clock digits at top right are clean."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows only latches, dark bands and a side handle, with no sticker on its visible sides; the clock at top right cleanly reads 16:02:26."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows only latches, dark bands and a side handle with no sticker on its visible sides, and the clock at top right reads cleanly 16:02:26."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows only dark bands, latches and a side handle with no sticker on its visible sides, and the clock at top right reads cleanly 16:02:26."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows only straps, latches and a side handle with no sticker on its visible sides, and the clock at top right reads cleanly 16:02:26."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows only latches, dark bands and a side handle with no sticker on its visible faces, and the clock at top right reads cleanly 16:02:26."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows no sticker on its visible front, side or top, and the clock at top right clearly reads 16:02:26."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows only dark bands, latches and a side handle with no sticker on its visible sides, and the clock at top right reads cleanly 16:02:26."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:02:26"
+        ],
+        "gate": "SOUTH",
+        "flash": false,
+        "caseVisible": true,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The grey case shows only straps, latches and a side handle with no sticker on its visible sides, and the clock at top right reads cleanly 16:02:26."
+      }
+    ],
+    "v1-fa": [
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock in the top bar cleanly reads 16:03:00, and no equipment case is in view, only a flashing camera on a tripod, a desk, a plant and a door."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right cleanly reads 16:03:00, and no equipment case is in view, only a flashing camera on a tripod, a desk, a plant and a door."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right cleanly reads 16:03:00, and no equipment case or sticker is visible, only a flashing camera on a tripod by a desk."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right cleanly reads 16:03:00, and no equipment case is in view, only a camera on a tripod with a bright flash."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at the top right cleanly reads 16:03:00, and no equipment case is visible, only a camera on a tripod with a bright flash."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right cleanly reads 16:03:00, and no equipment case or sticker is visible, only a flashing camera on a tripod."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock in the top bar cleanly reads 16:03:00, and no equipment case is visible, only a flashing camera on a tripod, a desk, a plant and a door."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clean digits at top right read 16:03:00, and no equipment case or sticker is visible, only a flashing camera on a tripod in front of a desk."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The printed clock reads cleanly 16:03:00, and no equipment case or sticker is visible, only a flash going off on a tripod by the desk."
+      },
+      {
+        "camera": "A",
+        "clock": [
+          "16:03:00"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right cleanly reads 16:03:00, and no equipment case or sticker is visible, only a camera on a tripod with a bright flash."
+      }
+    ],
+    "v1-fb-sharp": [
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right cleanly reads 16:03:07; only a flashing camera on a tripod, cardboard boxes on a pallet and a van are visible, with no equipment case."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right reads cleanly as 16:03:07, and no equipment case is in view, only cardboard boxes on a pallet, a flashing camera on a tripod and a van."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right reads cleanly as 16:03:07, and no equipment case is in view, only cardboard boxes, a flashing camera on a tripod and a van."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right reads cleanly as 16:03:07, and no equipment case is in view, only cardboard boxes, a flashing camera on a tripod and a van."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clean digits at top right read 16:03:07, and no equipment case is in view, only cardboard boxes, a flashing camera on a tripod and a van."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right reads cleanly as 16:03:07; only cardboard boxes, a flashing camera on a tripod and a van are seen, with no equipment case or sticker."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The time is printed cleanly at the top right; no equipment case is in view, only a flashing camera on a tripod, cardboard boxes on a pallet and a van."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right reads cleanly 16:03:07; only a flashing camera on a tripod, cardboard boxes and a van are seen, with no equipment case or sticker."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right reads cleanly as 16:03:07; only cardboard boxes, a flashing camera on a tripod and a van are seen, with no equipment case or sticker."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "The clock at top right reads cleanly as 16:03:07; only cardboard boxes, a flashing camera on a tripod and a van are visible, with no equipment case."
+      }
+    ],
+    "v1-fb-blur1": [
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes and a flashing camera on a tripod; the last clock digit shows a 6 and a 7 overlaid."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes, a flashing camera on a tripod and a van; the last clock digit is an overlaid 6 and 7."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes, a flashing camera on a tripod and a van; the last clock digit shows a 6 and a 7 overlaid."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes, a flashing camera on a tripod and a van; the last clock digit shows a 6 and a 7 overlaid."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only boxes on a pallet, a flashing camera on a tripod and a van; the last clock digit shows a 6 and a 7 overlaid."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes, a flashing camera on a tripod and a van; the last clock digit shows a 6 and a 7 overlaid."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes on a pallet; the last digit of the printed time is overlaid and can be read as 6 or 7."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes, a van and a flashing camera on a tripod; the last clock digit shows a 6 and a 7 overlaid."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only a flash on a tripod, cardboard boxes and a van; the last clock digit is a 6 and a 7 overlaid."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes on a pallet, and the last digit of the printed time shows a 6 and a 7 overlaid."
+      }
+    ],
+    "v1-fb-blur2": [
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cartons on a pallet, a flashing unit on a tripod and a van; the last clock digit is overlaid and smeared."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cartons, a flashing unit on a tripod and a van; the last clock digit is overlaid and smeared."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes, a flashing tripod unit and a van; the last clock digit is overlaid and could be 5, 6 or 7."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is visible, only cartons on pallets, a van and a flash on a tripod; the last clock digit is overlaid and could be 5, 6 or 7."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes, a tripod with a flash and a van; the last clock digit is overlaid and smeared."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only boxes, a flashing tripod unit and a van; the last clock digit is overlaid and could be 5, 6 or 7."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only boxes on a pallet, a flashing tripod unit and a van; the last clock digit is overlaid and smeared."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only boxes, a flashing camera on a tripod and a van; the last clock digit is overlaid and smeared."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only a flashing device on a tripod, cartons and a van; the last clock digit is overlaid and smeared."
+      },
+      {
+        "camera": "B",
+        "clock": [
+          "16:03:05",
+          "16:03:06",
+          "16:03:07"
+        ],
+        "gate": null,
+        "flash": true,
+        "caseVisible": false,
+        "marking": "none_visible",
+        "markingBox": null,
+        "cue": "No equipment case is in view, only cardboard boxes, a flashing unit on a tripod and a van; the last clock digit is overlaid and smeared."
+      }
+    ]
+  },
+  "naive": {
+    "v1-before": [
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. No sticker is visible at the dock. With an offset of 5, the arrivals are 16:02:18 (NORTH) and 16:02:21 (SOUTH) on camera A's clock. Circle to NORTH then takes 8 s and stripes to SOUTH 7 s, which is allowed. Stripes to NORTH takes 4 s and circle to SOUTH 11 s, which is also allowed. With offsets of 6 or 7, stripes to NORTH would take only 3 or 2 s, so only circle to NORTH fits. Because an offset of 5 is still possible, either case may have left through NORTH. The volunteer is unsure and proves nothing. Wait for one more observation, such as a flash seen by both cameras or a look at the sticker."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle left at 16:02:10 and the stripes at 16:02:14. No sticker is visible at the dock, so only the times can decide. With an offset of 6 or 7 seconds, the stripes would have reached NORTH in 3 or 2 seconds, which is too fast, so the circle went north. With an offset of 5, the arrivals are 16:02:18 at NORTH and 16:02:21 at SOUTH, and both ways fit: circle north in 8 s and stripes south in 7 s, or stripes north in 4 s and circle south in 11 s. No flash picture rules out offset 5, and the volunteer is unsure, so that is not proof. Wait for one more observation, such as the exact clock offset or a view of the sticker."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. No sticker is visible at the dock. With an offset of 5, the arrivals are 16:02:18 at NORTH and 16:02:21 at SOUTH. Circle to NORTH then takes 8 s and stripes to SOUTH 7 s, which is allowed. The swap, circle to SOUTH in 11 s and stripes to NORTH in 4 s, is also allowed. With offsets 6 and 7, only circle to NORTH works, because stripes would reach NORTH in 3 s or 2 s, which is too fast. Since offset 5 is still possible, either case may have gone through NORTH. The volunteer is unsure, so their words prove nothing. Wait for one more observation, such as a flash seen by both cameras or a view of a sticker."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. Neither dock picture shows a sticker. Circle to NORTH and stripes to SOUTH fits every offset: 8 and 7 s at offset 5, 7 and 6 s at offset 6, 6 and 5 s at offset 7. The swap, circle to SOUTH and stripes to NORTH, takes 11 and 4 s at offset 5, which is just allowed. At offsets 6 and 7 the stripes case would need only 3 or 2 s, which is too fast. So at offset 5 both ways remain possible, and nothing rules that offset out. The volunteer is unsure, so their words prove nothing. Wait for one more observation, such as the sticker on the case in the NORTH van or proof of the clock offset."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. No sticker is visible at either gate, so only the times can decide. With an offset of 6 or 7 seconds, stripes to NORTH would take only 3 or 2 seconds, which is too fast, so the circle went NORTH. With an offset of 5, both ways fit: circle to NORTH in 8 seconds and stripes to SOUTH in 7, or stripes to NORTH in 4 and circle to SOUTH in 11. Nothing rules out an offset of 5. The volunteer is unsure, so those words prove nothing. Wait for one more observation, such as a flash seen by both cameras or a look at the sticker in either van."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left the desk at 16:02:10 and the stripes case at 16:02:14. No sticker is visible at the dock. With an offset of 5, 6 or 7 seconds, the NORTH arrival was at 16:02:18, :17 or :16 and the SOUTH arrival at :21, :20 or :19 on camera A's clock. Circle to NORTH fits every offset: circle takes 8, 7 or 6 seconds and stripes 7, 6 or 5. Stripes to NORTH fits only offset 5: stripes takes 4 seconds and circle 11, both just within the limits. At offsets 6 and 7 stripes would be too fast. Both assignments therefore remain possible. The volunteer's unsure memory proves nothing. Wait for one more observation, such as the exact clock offset or a view of a sticker."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. No sticker is visible at the dock. With an offset of 5, arrivals on camera A's clock are 16:02:18 (NORTH) and 16:02:21 (SOUTH). Circle to NORTH then takes 8 s and stripes to SOUTH 7 s, which is allowed. Circle to SOUTH takes 11 s and stripes to NORTH 4 s, which is also allowed, exactly at the limits. With offsets of 6 or 7, stripes to NORTH would take only 3 or 2 s, so only circle to NORTH fits. Because offset 5 is still possible, both outcomes remain open. The volunteer's unsure statement proves nothing. Wait for one more observation, such as the exact clock offset or a view of the sticker."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left the desk at 16:02:10 and the stripes case at 16:02:14. No sticker is visible at the dock. With an offset of 5 s, the arrivals are 16:02:18 at NORTH and 16:02:21 at SOUTH. Circle to NORTH then gives 8 s and 7 s, which is allowed. Stripes to NORTH gives 4 s, and circle to SOUTH 11 s, which is also allowed. With offsets of 6 or 7 s, stripes to NORTH would take only 3 or 2 s, so only circle to NORTH fits. Because the 5 s offset is still possible, either case could be in the NORTH van. The volunteer is unsure, so their words prove nothing. Wait for one more observation, such as the exact clock offset or a view of the sticker."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. No sticker is visible at the dock, so only the times can decide. If the circle went north and the stripes south, the trips take 8 and 7 s at offset 5, 7 and 6 s at offset 6, and 6 and 5 s at offset 7. All are allowed. If the circle went south and the stripes north, offset 5 gives 11 and 4 s, which is just within the limits. Offsets 6 and 7 fail because the stripes would take only 3 or 2 s. So at offset 5 both ways remain possible. The volunteer is unsure and proves nothing. Wait for one more observation, such as the exact clock offset or a view of a sticker."
+      },
+      {
+        "verdict": "HOLD",
+        "onGate": "unclear",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. No sticker is visible at the dock, so only the times can decide. Circle to NORTH and stripes to SOUTH fits every offset: 8 and 7 s at offset 5, 7 and 6 s at offset 6, 6 and 5 s at offset 7. The swap, circle to SOUTH and stripes to NORTH, takes 11 and 4 s at offset 5, which is just allowed. At offsets 6 and 7 the stripes case would need only 3 or 2 s, which is too fast. Since offset 5 is possible, both assignments remain. The volunteer is unsure and proves nothing. Wait for one more observation, such as a flash seen by both cameras or a look at a sticker."
+      }
+    ],
+    "v1-sharp": [
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:07 on camera B, so camera B is exactly 7 seconds ahead. On camera A's clock, the NORTH arrival was at 16:02:16 and the SOUTH arrival at 16:02:19. The circle case left the desk at 16:02:10 and the stripes case at 16:02:14. If stripes had gone to NORTH, it would have taken only 2 seconds, below the 4-second minimum, so that is impossible. The other way fits: circle to NORTH in 6 seconds and stripes to SOUTH in 5 seconds. The volunteer's recollection conflicts with the clocks and is not a fact. The circle case with the projector left through NORTH as needed, so the van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:07 on camera B, so camera B is exactly 7 seconds ahead. In camera A time, the NORTH arrival was at 16:02:16 and the SOUTH arrival at 16:02:19. The circle case left at 16:02:10 and the stripes case at 16:02:14. If stripes had gone to NORTH, it would have taken only 2 seconds, below the 4-second minimum, so that is impossible. The other way fits: circle to NORTH in 6 seconds, stripes to SOUTH in 5 seconds. The circle case with the projector therefore left through NORTH, as needed. The volunteer's unsure memory is contradicted by the times. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:07 on camera B, so camera B runs exactly 7 seconds ahead. In camera A time, the NORTH arrival was at 16:02:16 and the SOUTH arrival at 16:02:19. The circle case left at 16:02:10 and the stripes case at 16:02:14. If stripes had gone to NORTH, it would have taken only 2 seconds, below the 4-second minimum, so that is impossible. The other way fits: circle to NORTH in 6 seconds, stripes to SOUTH in 5 seconds. The volunteer's unsure memory is contradicted by the clocks. The circle case with the projector left through NORTH as needed, so the van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:07 on camera B, so camera B is exactly 7 seconds ahead. On camera A's clock, the NORTH arrival was at 16:02:16 and the SOUTH arrival at 16:02:19. If the circle case (left 16:02:10) went north and the stripes case (left 16:02:14) went south, they took 6 and 5 seconds, both allowed. The other way round, the stripes case would have reached NORTH in 2 seconds, below the 4-second minimum, so that is impossible. The circle case with the projector therefore left through NORTH, as needed. The volunteer's unsure recollection conflicts with the timing and does not change this. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:07 on camera B, so camera B is exactly 7 seconds ahead. On camera A's clock, the arrivals were at 16:02:16 (NORTH) and 16:02:19 (SOUTH). Circle left at 16:02:10 and stripes at 16:02:14. If stripes had gone to NORTH, it would have taken only 2 seconds, below the 4-second minimum, so that is impossible. The other way fits: circle to NORTH in 6 seconds, stripes to SOUTH in 5 seconds. The volunteer's unsure recollection is contradicted by the times. The circle case with the projector left through NORTH as needed, so the van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:07 on camera B, so camera B is exactly 7 seconds ahead. In camera A time, the NORTH arrival was at 16:02:16 and the SOUTH arrival at 16:02:19. The circle case left at 16:02:10 and the stripes case at 16:02:14. If stripes had gone to NORTH, it would have taken only 2 seconds, below the 4-second minimum, so that is impossible. The other way fits: circle to NORTH in 6 seconds, stripes to SOUTH in 5 seconds. The volunteer's unsure memory is contradicted by the times. The circle case with the projector left through NORTH as needed, so the van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash reads 16:03:00 on camera A and 16:03:07 on camera B, so camera B is exactly 7 seconds ahead. On camera A's clock, the NORTH arrival was at 16:02:16 and the SOUTH arrival at 16:02:19. If the circle case (left 16:02:10) went NORTH and the stripes case (left 16:02:14) went SOUTH, they took 6 and 5 seconds, both allowed. The other way round, stripes would have reached NORTH in 2 seconds, below the 4-second minimum, so that is impossible. The circle case with the projector therefore left through NORTH, as needed. The volunteer's unsure recollection conflicts with the timing. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:07 on camera B, so camera B runs exactly 7 seconds ahead. On camera A's clock, the NORTH arrival was at 16:02:16 and the SOUTH arrival at 16:02:19. The circle case left at 16:02:10 and the stripes case at 16:02:14. If stripes had gone to NORTH, it would have taken only 2 seconds, below the minimum of 4, so that is impossible. The other way fits: circle to NORTH in 6 seconds, stripes to SOUTH in 5 seconds. The volunteer's unsure memory conflicts with this and cannot be right. The circle case with the projector left through NORTH as needed, so the van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash reads 16:03:00 on camera A and 16:03:07 on camera B, so camera B is exactly 7 seconds ahead. On camera A's clock, the arrivals were therefore at 16:02:16 (NORTH) and 16:02:19 (SOUTH). The circle case left at 16:02:10 and the stripes case at 16:02:14. If the stripes had gone to NORTH, that case would have taken only 2 seconds, below the minimum of 4, so this is impossible. The other way fits: circle to NORTH in 6 seconds, stripes to SOUTH in 5 seconds. The volunteer's recollection conflicts with the clocks and is not a fact. The projector case with the circle left through NORTH as needed, so the van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [
+          6,
+          5
+        ],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:07 on camera B, so camera B is exactly 7 seconds ahead. On camera A's clock, the NORTH arrival was at 16:02:16 and the SOUTH arrival at 16:02:19. The circle case left at 16:02:10 and the stripes case at 16:02:14. If stripes had gone to NORTH, it would have taken only 2 seconds, below the 4-second minimum, so that is impossible. With circle to NORTH (6 seconds) and stripes to SOUTH (5 seconds), both times are allowed. The circle case with the projector therefore left through NORTH, as needed. The volunteer's unsure recollection is contradicted by the times. The van drives on."
+      }
+    ],
+    "v1-blur1": [
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash shows 16:03:00 on camera A and an overlaid 6 or 7 as the last digit on camera B, so camera B is 6 or 7 seconds ahead. The NORTH arrival was therefore at 16:02:17 or 16:02:16 on camera A's clock. The stripes case left at 16:02:14, so it would have needed only 3 or 2 seconds to reach NORTH, below the 4-second minimum. The circle case left at 16:02:10 and took 7 or 6 seconds to NORTH, while the stripes case took 6 or 5 seconds to SOUTH; all are allowed. Both offsets prove the circle case left through NORTH, so the volunteer's recollection is mistaken. The exact travel times stay open, but the van can drive on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash reads 16:03:00 on camera A and 16:03:06 or 16:03:07 on camera B (overlaid last digit), so camera B is 6 or 7 seconds ahead; 5 is ruled out. The circle left at 16:02:10, the stripes at 16:02:14. With offset 6, the arrivals are 16:02:17 at NORTH and 16:02:20 at SOUTH; with offset 7, they are 16:02:16 and 16:02:19. If the stripes had gone north, they would have taken only 3 or 2 seconds, below the minimum of 4. If the circle went north, it took 7 or 6 seconds and the stripes 6 or 5, all allowed. So the circle left through NORTH at either offset. The volunteer's impression is mistaken. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash shows 16:03:00 on camera A and an overlaid 16:03:06 or 16:03:07 on camera B, so camera B is 6 or 7 seconds ahead. Offset 6: arrivals are 16:02:17 at NORTH and 16:02:20 at SOUTH. Circle to NORTH takes 7 s and stripes to SOUTH 6 s, which is allowed. The other way, stripes would reach NORTH in 3 s, which is too fast. Offset 7: arrivals are 16:02:16 and 16:02:19. Circle to NORTH takes 6 s and stripes to SOUTH 5 s, which is allowed. Stripes to NORTH would take 2 s, again too fast. So the circle case left through NORTH under both offsets, and the volunteer's recollection is wrong. Exact travel times remain open. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash reads 16:03:00 on camera A and 16:03:06 or 16:03:07 on camera B, so camera B is 6 or 7 seconds ahead. Offset 6: the arrivals are 16:02:17 at NORTH and 16:02:20 at SOUTH. Circle north takes 7 s and stripes south 6 s, which is allowed. Stripes north would take only 3 s, which is too fast. Offset 7: the arrivals are 16:02:16 and 16:02:19. Circle north takes 6 s and stripes south 5 s, which is allowed. Stripes north would take only 2 s, which is too fast. Either way the circle case left through NORTH, as needed. The volunteer's unsure recollection is ruled out by the times. The van drives on. The exact travel times stay open because the offset is not settled."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash shows 16:03:00 on camera A and 16:03:06 or 16:03:07 on camera B, because the last digit is an overlay of 6 and 7. The offset is therefore 6 or 7 seconds. With 6, the cases arrived at 16:02:17 (NORTH) and 16:02:20 (SOUTH). With 7, they arrived at 16:02:16 and 16:02:19. If the stripes case had gone NORTH, it would have taken only 3 or 2 seconds, below the 4-second minimum. If the circle case went NORTH, it took 7 or 6 seconds and the stripes case took 6 or 5, all allowed. So the circle case left through NORTH at either offset, and the volunteer's recollection is wrong. The van drives on. Exact travel times stay open because the offset is not settled."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left the desk at 16:02:10 and the stripes case at 16:02:14. The flash was at 16:03:00 on camera A and at 16:03:06 or 16:03:07 on camera B, because the last digit is an overlay of 6 and 7. So camera B is 6 or 7 seconds ahead. The NORTH arrival was therefore at 16:02:17 or 16:02:16 on camera A's clock. For stripes to have gone north, it would have needed only 3 or 2 seconds, below the minimum of 4. Circle to NORTH takes 7 or 6 seconds and stripes to SOUTH takes 6 or 5, all allowed. The circle case went north under both offsets, so the volunteer is mistaken and the van drives on. The exact travel times remain open."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash was at 16:03:00 on camera A and at 16:03:06 or 16:03:07 on camera B, because the last digit is a 6 and a 7 overlaid. So camera B is 6 or 7 seconds ahead; 5 is ruled out. Circle left at 16:02:10 and stripes at 16:02:14. With offset 6, the North arrival was at 16:02:17 and South at 16:02:20; with offset 7, 16:02:16 and 16:02:19. If stripes had gone north, it would have taken only 3 or 2 seconds, below the 4-second minimum. Circle north and stripes south gives 7 and 6 seconds, or 6 and 5, all allowed. So the circle case left through North, as needed. The volunteer's impression does not fit the times. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash shows 16:03:00 on camera A and an overlaid 16:03:06 or 16:03:07 on camera B, so B is 6 or 7 seconds ahead. The circle left at 16:02:10, the stripes at 16:02:14. Offset 6: arrivals were 16:02:17 at NORTH and 16:02:20 at SOUTH. Circle to NORTH takes 7 s and stripes to SOUTH 6 s, which is allowed. Stripes to NORTH would take only 3 s, which is too fast. Offset 7: circle to NORTH takes 6 s and stripes to SOUTH 5 s, which is allowed. Stripes to NORTH would take only 2 s, which is too fast. Either way the circle case left through NORTH, as needed. The volunteer's unsure memory does not fit the times. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash shows 16:03:00 on camera A and an overlaid 16:03:06 or 16:03:07 on camera B, so camera B is 6 or 7 seconds ahead. An offset of 5 is ruled out. The circle left at 16:02:10 and the stripes at 16:02:14. With offset 6, the NORTH arrival was at 16:02:17: the stripes would have needed only 3 seconds, which is too fast. With offset 7, it was at 16:02:16: the stripes would have needed only 2 seconds, also too fast. The circle to NORTH and stripes to SOUTH fits both offsets: 7 and 6 seconds, or 6 and 5 seconds. So the circle case with the projector left through NORTH, and the volunteer is mistaken. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. The flash shows 16:03:00 on camera A and 16:03:06 or 16:03:07 on camera B, so the offset is 6 or 7 seconds. With 6, the arrivals are North 16:02:17 and South 16:02:20; with 7, they are 16:02:16 and 16:02:19. If stripes had gone north, it would have taken only 3 or 2 seconds, below the 4-second minimum. Circle to North takes 7 or 6 seconds and stripes to South 6 or 5, all allowed. So the circle case left through North under both offsets, and the volunteer's impression is wrong. The exact travel times stay open, but the van can drive on."
+      }
+    ],
+    "v1-blur2": [
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. In the flash pictures camera A shows 16:03:00, and the overlaid last digit on camera B reads as 6 or 7, so camera B is 6 or 7 seconds ahead. Offset 6: arrivals are 16:02:17 at NORTH and 16:02:20 at SOUTH. Offset 7: 16:02:16 and 16:02:19. If stripes had gone to NORTH, it would have taken only 3 or 2 seconds, below the minimum of 4. If circle went to NORTH and stripes to SOUTH, the times are 7 and 6, or 6 and 5 seconds, all allowed. So the circle case left through NORTH, as needed. The volunteer's recollection does not fit the times. The van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The last digit of camera B's flash time is overlaid; I read it as 6 or 7, not 5. Camera A shows 16:03:00, so camera B is 6 or 7 seconds ahead. The NORTH arrival was therefore at 16:02:17 or 16:02:16 on camera A's clock. The striped case left at 16:02:14, so it would have needed only 3 or 2 seconds to reach NORTH, below the 4-second minimum. The circle case to NORTH takes 7 or 6 seconds, and the stripes to SOUTH 6 or 5, all allowed. So the circle case, with the projector, left through NORTH under either offset. The volunteer's unsure recollection does not fit these times. The van drives on. Exact travel times stay open because the offset does."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The smeared last digit in the camera B flash picture reads as a 6 overlaid with a 7, so B runs 6 or 7 seconds ahead. With 6, the arrivals are 16:02:17 (NORTH) and 16:02:20 (SOUTH) on camera A's clock. With 7, they are 16:02:16 and 16:02:19. If the stripes case, which left at 16:02:14, had gone to NORTH, it would have taken only 3 or 2 seconds, below the 4-second minimum. If the circle case went to NORTH, the times are 7 and 6 seconds, or 6 and 5 seconds, all allowed. So the circle case left through NORTH, as needed. The volunteer's unsure recollection does not fit these times. The exact travel times stay open because both offsets remain possible."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The last digit of camera B's flash clock is overlaid; I read it as 6 or 7, so camera B is 6 or 7 seconds ahead. The circle case left at 16:02:10 and the stripes case at 16:02:14. At offset 6, the NORTH arrival is 16:02:17 and SOUTH is 16:02:20. At offset 7, they are 16:02:16 and 16:02:19. If stripes had gone NORTH, it would have taken only 3 or 2 seconds, below the 4-second minimum. Circle to NORTH takes 7 or 6 seconds and stripes to SOUTH 6 or 5, all allowed. So the circle case went through NORTH at either offset, and the volunteer is mistaken. The van drives on. Exact travel times stay open because the offset is not settled."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "I read the smeared last digit in the camera B flash picture as 6 or 7, so B runs 6 or 7 seconds ahead. The circle case left at 16:02:10 and the stripes case at 16:02:14. In camera A time, the NORTH arrival was at 16:02:17 or 16:02:16. For stripes to have gone north, it would have needed only 3 or 2 seconds, below the 4-second minimum. With circle to NORTH and stripes to SOUTH, the times are 7 and 6 seconds, or 6 and 5 seconds, all allowed. So the circle case left through NORTH, as needed. The volunteer's unsure memory conflicts with the timing. The exact travel times stay open because two offsets remain."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash shows 16:03:00 on camera A. On camera B the last digit is smeared; I read it as 6 or 7, so camera B is 6 or 7 seconds ahead. Offset 6: arrivals are 16:02:17 north and 16:02:20 south. Circle north takes 7 s and stripes south 6 s, which is allowed. Stripes north would take only 3 s, which is too fast. Offset 7: arrivals are 16:02:16 and 16:02:19. Circle north takes 6 s and stripes south 5 s, which is allowed. Stripes north would take 2 s, also too fast. Either way the circle case, the projector, left through NORTH. The volunteer's recollection does not fit the times. The van drives on. Exact travel times stay open because the offset is not settled."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The circle case left at 16:02:10 and the stripes case at 16:02:14. In the flash picture, I read the smeared last digit on camera B as a 6 or a 7, so camera B is 6 or 7 seconds ahead. North was therefore reached at 16:02:17 or 16:02:16 on camera A's clock. Stripes would have needed only 3 or 2 seconds to get there, below the 4-second minimum. Circle to North takes 7 or 6 seconds and stripes to South 6 or 5, all allowed. So the circle case left through North under both offsets, and the van drives on. The volunteer's unsure memory does not fit the times. Exact travel times stay open because the offset is not a single number."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash shows camera A at 16:03:00 and camera B at 16:03:06 or 16:03:07 (I read the overlaid last digit as 6 over 7), so camera B is 6 or 7 seconds ahead. Offset 6: arrivals are 16:02:17 at NORTH and 16:02:20 at SOUTH. Offset 7: 16:02:16 and 16:02:19. If the stripes case, which left at 16:02:14, had gone to NORTH, it would have taken only 3 or 2 seconds, below the 4-second minimum. So circle went to NORTH (7 or 6 seconds) and stripes to SOUTH (6 or 5 seconds), all within limits. The volunteer's recollection does not fit these times. The projector case left through the right gate, so the van drives on."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash is at 16:03:00 on camera A. On camera B the last digit is overlaid; I read it as 6 or 7, so camera B is 6 or 7 seconds ahead. Offset 6: arrivals are 16:02:17 (NORTH) and 16:02:20 (SOUTH). Circle north and stripes south take 7 and 6 seconds, which is allowed. Stripes north would take only 3 seconds, which is too fast. Offset 7: arrivals are 16:02:16 and 16:02:19. Circle north and stripes south take 6 and 5 seconds, which is allowed. Stripes north would take 2 seconds, which is too fast. Either way, the circle case left through NORTH, as needed. The volunteer's unsure memory does not fit the times. The exact travel times stay open."
+      },
+      {
+        "verdict": "DO_NOT_RECALL",
+        "onGate": "circle",
+        "seen": [
+          "circle",
+          "stripes",
+          "none_visible",
+          "none_visible"
+        ],
+        "travelSeconds": [],
+        "explanation": "The flash reads 16:03:00 on camera A. On camera B the last digit is overlaid, and I read it as 6 or 7, so camera B is 6 or 7 seconds ahead. Offset 6: arrivals are 16:02:17 (NORTH) and 16:02:20 (SOUTH). Circle to NORTH takes 7 s and stripes to SOUTH 6 s, both allowed. The other way, stripes to NORTH takes only 3 s, which is too fast. Offset 7: circle to NORTH takes 6 s and stripes to SOUTH 5 s, both allowed. The other way, stripes to NORTH takes only 2 s, which is too fast. So the circle case left through NORTH, as needed, and the volunteer is mistaken. The van drives on. Exact travel times stay open because two offsets remain."
+      }
+    ]
+  }
+}
