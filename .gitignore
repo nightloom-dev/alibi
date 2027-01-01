@@ -1,0 +1,16 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.vercel/
+.claude/
+# organiser material, not ours to redistribute
+local/
+*.pdf
+HACKATHON.md
+# team working notes
+ALIBI_SPEC.md
+TECH_SPEC.md
