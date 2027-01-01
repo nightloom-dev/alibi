@@ -1,20 +1,129 @@
 # Alibi
 
-Two cameras, clocks that disagree, and two identical cases. Alibi works out which van took which case, and says so only when the evidence allows it.
+*Two cameras whose clocks disagree, two cases that look the same from behind. Alibi works out which van took which case, and says so only when the evidence allows it.*
 
-Being built for HackOrbit 2027, problem 04, *Which van took the case?*
+Live: _coming before submission_
 
-> **Status:** work in progress. There is no runnable code here yet.
+Video: _coming before submission_
 
-## The idea
+![The Alibi page: the verdict as a road sign, six camera photos, and two films of the corridor with the impossible one crossed out](docs/screen.png)
 
-A model that gets every photo and the witness's words in one prompt can tell a fluent story about the wrong van. Alibi keeps two questions apart:
+Built for HackOrbit 2027, Problem 04 (*Which van took the case?*).
 
-- **What do the pixels show?** A vision model reads each still on its own, without the other photos or the witness.
-- **What does time permit?** Plain code keeps every route that fits the clocks and the walking times, and drops a route only when an observation rules it out.
+## The problem
 
-If more than one route survives, the answer is to hold and make one more check, not to guess.
+One case holds a projector, the other a sound mixer. Only a sticker tells them apart, and only the camera at the desk ever sees it. At the dock a second camera catches two plain backs, on a clock that runs 5 to 7 seconds ahead. On the way one porter may have passed the other. The north van is already on the road and needs the projector. A volunteer thinks it got the mixer.
 
-## License
+Two stories can fit the same photos. So the useful question is which observation rules one of them out, and what to do until there is one.
 
-[MIT](./LICENSE)
+## How it works
+
+```text
+photo ──> model call, this photo only ──> what it shows ──┐
+photo ──> model call, this photo only ──> what it shows ──┼──> every clock offset × both orders ──> verdict
+photo ──> model call, this photo only ──> what it shows ──┘               plain code
+```
+
+1. **The model reads, one photo per request.** The route takes one picture and nothing else: no file name, no other photo, no story, no volunteer. Back come the sticker, the gate and every second the digits allow. Flash photos are read three times and the answers are merged, so one overconfident reading cannot narrow the clocks.
+2. **Code tries every story.** Each clock offset that is still possible, with both orders at the gates. A story is dropped only when a walk in it breaks the limits of the corridor (4 to 11 seconds), or when the driver has read another sticker.
+3. **The verdict is firm only if every story that is left puts the same case on the van.** If they differ, the answer is HOLD and the next check to make. If none is left, it is CONFLICT: the readings contradict each other.
+
+The volunteer's words are shown next to the result. The solver has no input for them.
+
+One consequence: **clocks can rule an overtake out, but never prove one.** Whenever an overtake fits the times, the plain order fits too. Only a sticker read at the van can prove it, so the page also takes the driver's answer.
+
+## Results
+
+Recorded with Claude Opus 5.6 on 1 January 2027, 22:54 UTC. Only the model's answers are stored: the page works out every verdict from them again.
+
+| Moment | Stickers at the desk | Flash as read, A and B | B is ahead by | Alibi | One prompt, 10 runs |
+|---|---|---|---|---|---|
+| First venue, before the flash | circle, stripes | none yet | 5, 6 or 7 s | HOLD | 10 right |
+| First venue, sharp flash | circle, stripes | 16:03:00, 16:03:07 | 7 s | DO NOT RECALL | 10 right |
+| First venue, blurred flash | circle, stripes | 16:03:00, 16:03:06 or 07 | 6 or 7 s | DO NOT RECALL | 10 right |
+| First venue, heavy blur | circle, stripes | 16:03:00, 16:03:05, 06 or 07 | 5, 6 or 7 s | HOLD | **0 right** |
+| Second venue, before the flash | diamond, triangle | none yet | 5, 6 or 7 s | HOLD | not recorded |
+| Second venue, sharp flash | diamond, triangle | 16:06:00, 16:06:07 | 7 s | RECALL | 10 right |
+
+- **The blurred flash is enough.** At 6 s the stripes would have had 3 seconds for the walk to the north gate, at 7 s only 2. The exact walking times stay open, the van does not.
+- **The second venue repeats the same seconds on purpose.** Only the stickers and their order change, and the verdict flips.
+
+**Against one prompt.** The baseline is the same model with every photo, every rule, the volunteer marked as unsure, and the instruction to check both orders at every offset. It is good at this: 40 of 50 runs right, no sticker invented at the dock, and right walking times in all 20 runs that gave them. It fails on the heavy blur. Asked in one prompt, it left out one of the three overlaid digits: all ten explanations read 6 or 7 and drop the 5, so it lets the van drive on where the evidence only allows waiting. Shown that photo alone, the same model listed 5, 6 and 7 in 10 readings of 10. We have not established why: the single prompt has more to do and is worded differently, and another wording may do better.
+
+**How well it reads.** 14 pictures, 10 readings each, counted against what was drawn. The sticker, or that there is none to see: 140 of 140. Every second the picture allows and no other: 140 of 140. A sticker named in a picture that shows none: 0 of 100. The four stills from the problem statement, checked locally: 40 of 40. Those are not ours to publish, so they are not in this repository.
+
+**Without a piece of evidence.** Three switches on the page feed the same solver damaged input. Bold is wrong.
+
+| Switch | First venue, before and after the flash | Second venue, before and after the flash |
+|---|---|---|
+| Ignore the stickers | HOLD, HOLD | HOLD, HOLD |
+| Ignore the clocks | HOLD, HOLD | HOLD, HOLD |
+| Believe the volunteer | **RECALL**, CONFLICT | **DO NOT RECALL**, CONFLICT |
+
+Without stickers or clocks the answer is lost, but not wrong. Before the flash, believing the volunteer turns a van with the right case around at the first venue and lets a van with the wrong case go at the second. After it, the volunteer contradicts the clocks.
+
+## Run it
+
+Requires Node 22.18 or newer.
+
+```bash
+npm ci
+npm run dev                  # http://localhost:3000
+```
+
+Everything recorded works without a key. So does **Your own case**: change the times, the stickers or the limits, and the stills are drawn again. A key is needed only to read photos live, yours included: copy `.env.example` to `.env.local`, set `ANTHROPIC_API_KEY` and give the key a spending limit. Any reading can also be set by hand.
+
+```bash
+npm test                     # solver, 20,000 random venues, isolation, routes, recorded runs
+npm run typecheck
+npm run record -- --check    # 40 paid calls, writes nothing
+npm run record               # records everything again, about $4
+```
+
+The random test plays a true story first, then shows the solver only what two cameras would have caught of it. Every firm verdict has to be true, and the true story has to be among those left. The recordings are tied to the exact pictures, prompts and model by a hash, and the tests fail if one of them changes without a new recording.
+
+## Where things are
+
+```text
+lib/core                   the solver: plain TypeScript, no network, no model
+lib/llm                    prompts, model client, request checks, input hash
+lib/scenarios.ts           both venues as data
+lib/frames.ts              draws the camera stills from that data
+lib/recorded.ts            counts the recordings
+lib/explain.ts             every sentence about a verdict, built from the solution
+lib/own.ts                 a case of your own
+lib/live.ts                live readings: one request per photo, uploads lose their metadata
+lib/state.ts, components   the page
+app/api                    inspect-frame: one photo; naive: the one-prompt baseline
+fixtures                   recorded model answers, never edited by hand
+scripts                    draw the stills, record the model
+*_SPEC.md                  the team's specification, in Russian
+```
+
+## Limits
+
+- The verdict is right if the readings are right and the conditions hold: exactly two cases, one constant clock offset, the same walking limits for both, nobody moved a sticker.
+- The stills are drawn, and the long exposure is simulated. Reading real security footage was not measured.
+- If the model loses the true second of a smeared clock, a firm verdict can be wrong. That is why the flash is read three times.
+- The driver's answer is taken as a fact. The volunteer's words never are.
+- Isolation ends at the request: the call that reads a dock photo carries nothing from the desk camera, but it is the same model.
+
+## Credits
+
+| What | License |
+|---|---|
+| Claude Opus 5.6 (`claude-opus-5-6`) through the Anthropic API | Commercial API |
+| Next.js 16, React 19, zod 4 | MIT |
+| Anthropic TypeScript SDK, TypeScript | Apache-2.0 |
+| sharp, only to save the stills as PNG | Apache-2.0, bundles libvips (LGPL-3.0) |
+| Atkinson Hyperlegible Next and Mono, the page | SIL OFL 1.1 |
+| DejaVu Sans Mono and Noto Sans, lettering in the stills | Bitstream Vera license, SIL OFL 1.1 |
+| Camera stills and the corridor model | Our own drawings and renders, MIT |
+
+The premise and the numbers of the first venue come from the HackOrbit 2027 Problem 04 brief.
+
+**Shared with [Tacit](https://github.com/nightloom-dev/tacit), our other entry in this hackathon:** the model client and the request checks (`lib/llm/client.ts`, `lib/llm/http.ts`), the retry and parallel helpers in `scripts/record.ts`, the stand-in for the provider in `test/api.test.ts`, and the config files. Here they were changed to carry pictures. The solver, the prompts, the stills and the page were written for Alibi.
+
+**AI tools.** Claude Code wrote the code, the tests, the stills and the corridor model from the team's specification. In the product Claude Opus 5.6 reads the photos and plays the one-prompt baseline. Times, routes and verdicts are plain code.
+
+Licensed under the [MIT License](./LICENSE).
