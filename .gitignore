@@ -11,3 +11,5 @@ next-env.d.ts
 local/
 *.pdf
 HACKATHON.md
+*.tsbuildinfo
+next-env.d.ts
