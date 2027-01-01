@@ -1,6 +1,6 @@
 # Alibi — Спецификация идеального сайта-демо (UI/UX)
 
-> **Связанный документ:** [ALIBI_SPEC.md](/data/Code/Team/hackathons/alibi/ALIBI_SPEC.md)  
+> **Связанный документ:** [ALIBI_SPEC.md](./ALIBI_SPEC.md)  
 > **Задача:** HackOrbit Problem 04 — *Which van took the case?* *(Multimodal AI / Time and uncertainty)*  
 > **Цель сайта:** за **15 секунд** без прокрутки и чтения README визуально доказать разделение «что видно в пикселях» vs «что допускает физика времени», а за **90 секунд** провести судью через все 4 ключевых доказательства (*Hold → Flash → Blur Slider → Venue 2 Proven Recall + Ablations*).
 
