@@ -10,6 +10,7 @@ const SECURITY_HEADERS = {
 const config: NextConfig = {
   reactStrictMode: true,
   devIndicators: false,
+  agentRules: false,
   poweredByHeader: false,
   headers: async () => [
     { source: '/:path*', headers: Object.entries(SECURITY_HEADERS).map(([key, value]) => ({ key, value })) },

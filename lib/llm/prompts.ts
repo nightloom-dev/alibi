@@ -101,7 +101,7 @@ export function naiveInput({ venue, exposure }: State, pictures: Record<FrameId,
     frames: ids.map((id) => pictures[id]),
     travel,
     offsetRange,
-    need: { ...need, what: contents[need.mark] },
+    need: { ...need, what: contents[need.mark] ?? 'case' },
     witness: witness.words,
   }
 }
