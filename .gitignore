@@ -11,6 +11,3 @@ next-env.d.ts
 local/
 *.pdf
 HACKATHON.md
-# team working notes
-ALIBI_SPEC.md
-TECH_SPEC.md
