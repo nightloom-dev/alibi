@@ -10,7 +10,7 @@ import { STATES } from '../lib/scenarios.ts'
 import type { State as Moment } from '../lib/scenarios.ts'
 import { promptKey } from '../lib/state.ts'
 import type { Action, State } from '../lib/state.ts'
-import { EXPOSURE_NAMES } from './Strip.tsx'
+import { EXPOSURE_NAMES } from './photos.tsx'
 import { Toggle } from './ui.tsx'
 
 const Says = ({ verdict, right }: { verdict: Verdict; right: boolean }) => (

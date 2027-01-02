@@ -3,9 +3,8 @@ import { firmName, gateName, markName, storyName, VERDICT_NAMES } from '../lib/e
 import type { Recorded } from '../lib/recorded.ts'
 import type { FrameId } from '../lib/scenarios.ts'
 import type { View } from '../lib/state.ts'
-import { times } from './Strip.tsx'
+import { times } from './photos.tsx'
 import { Photo, Sticker } from './ui.tsx'
-import { RoadSign } from './Verdict.tsx'
 
 const REPO = 'https://github.com/nightloom-dev/alibi'
 
@@ -96,7 +95,7 @@ export function About({ recorded, view, picture }: { recorded: Recorded; view: V
             <h3>Only agreement is a verdict</h3>
             <p>Every story left must put the same case on the van. If they differ, the answer is hold and one more look.</p>
             <p className="flow-end" data-verdict={view.verdict}>
-              <RoadSign verdict={view.verdict} />
+              <b className="lamp">{view.venue.need.gate}</b>
               <strong>{VERDICT_NAMES[view.verdict]}</strong>
               <span>{firm ? 'The stories that are left agree.' : view.verdict === 'HOLD' ? 'The stories that are left disagree.' : 'No story is left.'}</span>
             </p>

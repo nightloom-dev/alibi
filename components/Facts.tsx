@@ -7,7 +7,7 @@ import { EXPOSURES } from '../lib/scenarios.ts'
 import type { Exposure, FrameId } from '../lib/scenarios.ts'
 import { view as derive } from '../lib/state.ts'
 import type { Action, State, View } from '../lib/state.ts'
-import { EXPOSURE_NAMES } from './Strip.tsx'
+import { EXPOSURE_NAMES } from './photos.tsx'
 import { Sticker } from './ui.tsx'
 
 interface FactsProps {

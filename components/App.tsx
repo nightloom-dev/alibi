@@ -1,5 +1,6 @@
 'use client'
 
+import { useState } from 'react'
 import { VERDICT_NAMES } from '../lib/explain.ts'
 import type { Recorded } from '../lib/recorded.ts'
 import { About } from './About.tsx'
@@ -7,30 +8,40 @@ import { Compare } from './Compare.tsx'
 import { Facts } from './Facts.tsx'
 import { Films } from './Films.tsx'
 import { Frame } from './Frame.tsx'
-import { Own } from './Own.tsx'
-import { Strip } from './Strip.tsx'
 import { Button } from './ui.tsx'
-import { flipTheme, SOURCE, tabGo, tabHere, TABS, useAlibi } from './use-alibi.ts'
-import { Verdict } from './Verdict.tsx'
+import { SOURCE, tabGo, tabHere, TABS, useAlibi } from './use-alibi.ts'
+import { Dock } from './Dock.tsx'
+import { Proof } from './Proof.tsx'
 
 export function App({ recorded }: { recorded: Recorded }) {
-  const { state, view, dispatch, picture, run, stop, cues, setCues, now, setNow, open, setOpen, far } = useAlibi(recorded)
+  const alibi = useAlibi(recorded)
+  const { state, view, dispatch, picture, run, stop, setNow, open, setOpen, far } = alibi
   const { exposure, offset } = view
+  /** How many times the strobe went off. Every flash is a new white frame. */
+  const [flashes, setFlashes] = useState(0)
+  const flash = () => {
+    setFlashes(flashes + 1)
+    dispatch({ do: 'go', scene: state.scene, exposure: 'sharp' })
+  }
   return (
     <>
-      <header className="top">
+      <header className="top" data-far={far || undefined}>
         <a className="logo" href="/" aria-label="Alibi, start again">
-          <svg viewBox="0 0 34 34" aria-hidden>
-            <path d="M7.5 3.5h19l5 27h-29z" />
-            <text x="17" y="26">
-              A
-            </text>
-          </svg>
           Alibi
         </a>
         <nav aria-label="Cases">
           {TABS.map((tab) => (
-            <button key={tab.label} type="button" aria-current={tabHere(state, view, tab) ? 'page' : undefined} onClick={() => dispatch(tabGo(tab))}>
+            <button
+              key={tab.label}
+              type="button"
+              aria-current={tabHere(state, view, tab) ? 'page' : undefined}
+              onClick={() => {
+                if (tab.flash && state.scene === tab.scene && !exposure) flash()
+                else dispatch(tabGo(tab))
+                // A case of your own is typed in under its photos.
+                if (tab.scene === 'own') document.getElementById('proof-title')?.scrollIntoView()
+              }}
+            >
               {tab.label}
             </button>
           ))}
@@ -39,7 +50,7 @@ export function App({ recorded }: { recorded: Recorded }) {
           {VERDICT_NAMES[view.verdict]}
         </p>
         <p className="source" data-source={view.source}>
-          {SOURCE[view.source]}
+          {state.run.at === 'running' ? `Reading, ${state.run.waiting.length} of ${view.ids.length} photos left` : SOURCE[view.source]}
         </p>
         {view.source !== 'recorded' && view.source !== 'drawn' && state.run.at !== 'running' && (
           <Button icon="undo" onClick={() => dispatch({ do: 'recorded', ids: view.ids })}>
@@ -55,26 +66,16 @@ export function App({ recorded }: { recorded: Recorded }) {
             Run live
           </Button>
         )}
-        <button type="button" className="theme" onClick={flipTheme}>
-          <span className="sr">Switch between light and dark</span>
-          <svg viewBox="0 0 16 16" aria-hidden>
-            <path d="M8 1.5a6.5 6.5 0 1 0 0 13z" />
-            <circle cx="8" cy="8" r="6.5" />
-          </svg>
-        </button>
       </header>
       <main>
-        <Verdict state={state} view={view} dispatch={dispatch} />
-        <Strip state={state} view={view} dispatch={dispatch} picture={picture} cues={cues} onCues={setCues} now={now} onOpen={setOpen} onRun={run} />
-        {state.scene === 'own' && <Own state={state} view={view} dispatch={dispatch} />}
-        <Films key={`${state.scene} ${exposure} ${offset} ${state.driver}`} view={view} dispatch={dispatch} onNow={setNow} />
+        <Dock state={state} view={view} dispatch={dispatch} flashes={flashes} onFlash={flash} />
+        <Proof alibi={alibi} onFlash={flash} />
+        <Films key={`${state.scene} ${exposure} ${offset} ${state.driver}`} view={view} onNow={setNow} />
         <Facts state={state} view={view} recorded={recorded} dispatch={dispatch} picture={picture} />
         <Compare state={state} recorded={recorded} dispatch={dispatch} />
       </main>
       <About recorded={recorded} view={view} picture={picture} />
-      {open && view.ids.includes(open) && (
-        <Frame id={open} state={state} view={view} dispatch={dispatch} picture={picture} onOpen={setOpen} />
-      )}
+      {open && view.ids.includes(open) && <Frame id={open} state={state} view={view} dispatch={dispatch} picture={picture} onOpen={setOpen} />}
     </>
   )
 }

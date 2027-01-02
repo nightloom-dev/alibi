@@ -1,10 +1,9 @@
 import { useEffect, useRef, useState } from 'react'
-import type { Dispatch } from 'react'
 import { formatClock } from '../lib/core/time.ts'
 import type { Evidence, Hypothesis, Mark, Route, Solution, Trip } from '../lib/core/types.ts'
 import { either, fate, gateName, storyName } from '../lib/explain.ts'
-import type { Action, View } from '../lib/state.ts'
-import { Button, Photo, Pick, Sign, Sticker } from './ui.tsx'
+import type { View } from '../lib/state.ts'
+import { Button, Sign, Sticker } from './ui.tsx'
 
 const clamp = (v: number, min: number, max: number) => Math.min(max, Math.max(min, v))
 const ease = (k: number) => k * k * (3 - 2 * k)
@@ -91,7 +90,15 @@ function Steps({ trip, evidence: { desk, travel }, time }: { trip: Trip; evidenc
 function Missing({ trip, travel }: { trip: Trip; travel: Evidence['travel'] }) {
   if (trip.duration >= travel.min) return null
   const path = Array.from({ length: 25 }, (_, i) => point(walk(mix(Math.max(0, trip.duration) / travel.min, 1, i / 24), trip.to)))
-  return <polyline className="missing" points={path.slice(3).map((p) => p.join()).join(' ')} />
+  const [x, y] = path[0]
+  return (
+    <g className="missing">
+      <polyline points={path.slice(3).map((p) => p.join()).join(' ')} />
+      <text x={Math.min(x - 60, 1240)} y={y + 104}>
+        {trip.duration > 0 ? `${trip.duration} s: only this far` : 'no time to walk'}
+      </text>
+    </g>
+  )
 }
 
 const TENTS: Spot[] = [
@@ -153,48 +160,8 @@ function Corridor({ story, evidence, time }: { story: Hypothesis; evidence: Evid
   )
 }
 
-/** The same two walks against the clock. The pale band is where an arrival is allowed. */
-function Scale({ story, evidence, from, to, time }: { story: Hypothesis; evidence: Evidence; from: number; to: number; time: number }) {
-  const { desk, travel } = evidence
-  const at = (t: number) => `${(clamp((t - from) / (to - from), 0, 1) * 100).toFixed(2)}%`
-  const span = (a: number, b: number) => ({ left: at(a), right: `calc(100% - ${at(b)})` })
-  return (
-    <ol className="scale">
-      {story.trips.map((trip, i) => {
-        const left = desk[trip.from].t
-        const bad = story.violations.find((v) => v.trip === i)
-        return (
-          <li key={i} data-bad={bad ? '' : undefined}>
-            <Sticker mark={trip.mark} label />
-            <div className="scale-track">
-              <span className="scale-window" style={span(left + travel.min, left + travel.max)} />
-              <span className="scale-bar" style={span(left, clamp(trip.arrival, left, Math.max(left, time)))} />
-              <span className="scale-photo" style={{ left: at(left) }}>
-                <Photo n={trip.from + 1} />
-              </span>
-              <span className="scale-photo" style={{ left: at(trip.arrival) }}>
-                <Photo n={trip.to + 3} />
-              </span>
-            </div>
-            <p>
-              <strong>{trip.duration} s</strong>{' '}
-              {bad?.rule === 'too_fast'
-                ? `of at least ${travel.min}`
-                : bad?.rule === 'too_slow'
-                  ? `of at most ${travel.max}`
-                  : bad
-                    ? 'against the driver'
-                    : 'fits'}
-            </p>
-          </li>
-        )
-      })}
-    </ol>
-  )
-}
-
 function Film({ route, view, time }: { route: Route; view: View & { evidence: Evidence; solution: Solution; offset: number }; time: number | null }) {
-  const { evidence, solution, offset, venue } = view
+  const { evidence, solution, offset } = view
   const story = solution.hypotheses.find((h) => h.offset === offset && h.route === route)!
   const { works } = fate(solution, route)
   const rest = time === null
@@ -211,26 +178,13 @@ function Film({ route, view, time }: { route: Route; view: View & { evidence: Ev
             </span>
           ))}
         </p>
-        <p className="fate" data-fate={works.length === 0 ? 'out' : works.length < evidence.offsets.length ? 'some' : 'in'}>
+        <p className="fate">
           {rest ? status : 'Playing'}
         </p>
       </header>
       <div className="film-stage">
         <Corridor story={story} evidence={evidence} time={time ?? Infinity} />
-        {rest && ruledOut && (
-          <svg className="crayon" viewBox="0 0 2200 600" aria-hidden>
-            <filter id={`wax-${route}`} x="-5%" y="-5%" width="110%" height="110%">
-              <feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="2" seed="4" />
-              <feDisplacementMap in="SourceGraphic" scale="15" />
-            </filter>
-            <g filter={`url(#wax-${route})`}>
-              <path d="M560 96c220 84 470 196 690 262 120 40 230 96 372 156" pathLength="1" />
-              <path d="M1640 78c-190 108-420 182-640 288-130 62-270 92-420 166" pathLength="1" />
-            </g>
-          </svg>
-        )}
       </div>
-      <Scale story={story} evidence={evidence} from={filmStart(evidence)} to={filmEnd(evidence, venue.offsetRange.min)} time={time ?? Infinity} />
     </article>
   )
 }
@@ -241,7 +195,7 @@ const filmEnd = ({ dock }: Evidence, smallest: number) => dock[1].t - smallest +
 /** How long a film plays. */
 const PLAY_SECONDS = 7.5
 
-export function Films({ view, dispatch, onNow }: { view: View; dispatch: Dispatch<Action>; onNow: (photo: number | null) => void }) {
+export function Films({ view, onNow }: { view: View; onNow: (photo: number | null) => void }) {
   const { evidence, solution, offset, venue } = view
   const from = evidence ? filmStart(evidence) : 0
   const to = evidence ? filmEnd(evidence, venue.offsetRange.min) : 1
@@ -283,10 +237,9 @@ export function Films({ view, dispatch, onNow }: { view: View; dispatch: Dispatc
     setPlaying(false)
     setTime(t >= to - 0.05 ? null : t)
   }
-  const all = Array.from({ length: venue.offsetRange.max - venue.offsetRange.min + 1 }, (_, i) => venue.offsetRange.min + i)
   return (
     <section className="films" aria-labelledby="films-title">
-      <h2 id="films-title" className="sr">
+      <h2 id="films-title">
         Two stories for the same photos
       </h2>
       <div className="deck">
@@ -300,18 +253,6 @@ export function Films({ view, dispatch, onNow }: { view: View; dispatch: Dispatc
         >
           {playing ? 'Pause' : 'Play both films'}
         </Button>
-        <Pick
-          name="offset"
-          legend="Camera B’s clock runs ahead by"
-          options={all.map((d) => ({
-            value: d,
-            label: evidence.offsets.includes(d) ? `${d} s` : <s>{d} s</s>,
-            disabled: !evidence.offsets.includes(d),
-            title: evidence.offsets.includes(d) ? undefined : 'Ruled out by the flash',
-          }))}
-          value={offset}
-          onPick={(d) => dispatch({ do: 'offset', offset: d })}
-        />
         <label className="scrub">
           <span>Desk clock</span>
           <input type="range" min={from} max={to} step="0.05" value={time ?? to} onChange={(e) => seek(Number(e.target.value))} aria-valuetext={formatClock(Math.floor(time ?? to))} />
@@ -323,10 +264,6 @@ export function Films({ view, dispatch, onNow }: { view: View; dispatch: Dispatc
           <Film key={route} route={route} view={{ ...view, evidence, solution, offset }} time={time} />
         ))}
       </div>
-      <p className="films-note">
-        <span className="films-key" aria-hidden /> where an arrival fits a walk of {evidence.travel.min} to {evidence.travel.max} s. One
-        mark on the floor is one second.
-      </p>
     </section>
   )
 }

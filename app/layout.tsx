@@ -1,8 +1,8 @@
 import type { Metadata } from 'next'
-import { Atkinson_Hyperlegible_Mono, Atkinson_Hyperlegible_Next } from 'next/font/google'
+import { Barlow, Barlow_Condensed } from 'next/font/google'
 
-const text = Atkinson_Hyperlegible_Next({ subsets: ['latin'], variable: '--font-text' })
-const mono = Atkinson_Hyperlegible_Mono({ subsets: ['latin'], variable: '--font-mono' })
+const text = Barlow({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-text' })
+const sign = Barlow_Condensed({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-sign' })
 
 const title = 'Alibi: which van took the case?'
 const description =
@@ -16,11 +16,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    // theme.js adds `data-theme` before React starts, which the server cannot know about.
-    <html lang="en" className={`${text.variable} ${mono.variable}`} suppressHydrationWarning>
-      <head>
-        <script src="/theme.js" />
-      </head>
+    <html lang="en" className={`${text.variable} ${sign.variable}`}>
       <body>{children}</body>
     </html>
   )

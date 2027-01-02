@@ -23,15 +23,6 @@ export const SOURCE = {
   drawn: 'Read as drawn',
 }
 
-export function flipTheme() {
-  const root = document.documentElement
-  const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
-  root.dataset.theme = dark ? 'light' : 'dark'
-  try {
-    localStorage.setItem('theme', root.dataset.theme)
-  } catch {} // the choice still holds until the page is closed
-}
-
 /** Whether a tab is the one on screen. */
 export const tabHere = (state: State, view: View, { scene, flash }: (typeof TABS)[number]) =>
   state.scene === scene && (flash === undefined || flash === (view.exposure !== null))

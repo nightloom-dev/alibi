@@ -6,7 +6,7 @@ Live: _coming before submission_
 
 Video: _coming before submission_
 
-![The Alibi page: the verdict as a road sign, six camera photos, and two films of the corridor with the impossible one crossed out](docs/screen.png)
+![The Alibi page: “Do not recall the north van”, and the two vans with their doors open, the circle case in the north one and the stripes case in the south one](docs/screen.png)
 
 Built for HackOrbit 2027, Problem 04 (*Which van took the case?*).
 

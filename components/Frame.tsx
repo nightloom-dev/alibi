@@ -5,7 +5,7 @@ import type { Marking } from '../lib/contract.ts'
 import { loadPhoto } from '../lib/live.ts'
 import type { FrameId } from '../lib/scenarios.ts'
 import type { Action, State, View } from '../lib/state.ts'
-import { Cues, describe } from './Strip.tsx'
+import { Cues, describe } from './photos.tsx'
 import { Button, Photo } from './ui.tsx'
 
 const TIME = '([01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d'
