@@ -1,20 +1,39 @@
 # Alibi
 
-*Two cameras whose clocks disagree, two cases that look the same from behind. Alibi works out which van took which case, and says so only when the evidence allows it.*
+*Two vans left with two cases that look the same from behind. Alibi says which one took which, and only when the evidence leaves one answer.*
 
-Live: https://alibi-dock.vercel.app
-
-Video: _coming before submission_
+> **Live:** https://alibi-dock.vercel.app · **Demo video:** _coming before submission_
 
 ![The Alibi page: “Do not recall the north van”, and the two vans with their doors open, the circle case in the north one and the stripes case in the south one](docs/screen.png)
 
+Smear one flash photo badly enough, hand every photo to one careful prompt, and it says "do not recall" **10 times out of 10**. The evidence at that moment still allows both answers. **Alibi** reads the same photos with the same model and says **hold**.¹
+
+- **Claude reads, arithmetic decides.** The model sees one photo per request and reports what is in it: a sticker, a clock, a gate. It is never asked which van. Plain code tries every story the readings allow.
+- **It knows when not to answer.** If two stories fit the photos, the doors stay shut and the page names the next check to make. A memory is shown, but never counted as evidence.
+- **Every firm answer is tested against the truth.** 20,000 random venues are played out first, then the solver gets only what two cameras would have caught. No firm verdict may be false, and the true story may never be thrown away.
+- **Not just for vans.** Parcels, lab samples, luggage: wherever two cameras with different clocks watched two things that look alike, the question is the same.
+
+¹ <sub>The same prompt is right in all 40 of its other recorded runs. [The full comparison](#results) is below, with what we do not know about this failure.</sub>
+
 Built for HackOrbit 2027, Problem 04 (*Which van took the case?*).
+
+## Try it in a minute
+
+Nothing to install and no key needed: https://alibi-dock.vercel.app
+
+1. The page opens on the answer. Press **Take the flash away**: the doors shut, because two stories fit the photos.
+2. Press **Add the flash check**. Both cameras see one flash, the clocks line up, and one story falls apart.
+3. Under **How it knows**, switch the flash photo to **Heavy blur**. The answer goes back to hold.
+4. Open **Second venue**. The seconds are the same, the stickers are not, and the van has to come back.
+5. Open **Your own case** and change the times, the stickers or the limits.
 
 ## The problem
 
 One case holds a projector, the other a sound mixer. Only a sticker tells them apart, and only the camera at the desk ever sees it. At the dock a second camera catches two plain backs, on a clock that runs 5 to 7 seconds ahead. On the way one porter may have passed the other. The north van is already on the road and needs the projector. A volunteer thinks it got the mixer.
 
 Two stories can fit the same photos. So the useful question is which observation rules one of them out, and what to do until there is one.
+
+![Before the flash: “Hold. Do not recall the north van yet”, both vans shut, each marked “circle or stripes”, and a flash lamp between them](docs/hold.png)
 
 ## How it works
 
@@ -29,6 +48,10 @@ photo ──> model call, this photo only ──> what it shows ──┘       
 3. **The verdict is firm only if every story that is left puts the same case on the van.** If they differ, the answer is HOLD and the next check to make. If none is left, it is CONFLICT: the readings contradict each other.
 
 The volunteer's words are shown next to the result. The solver has no input for them.
+
+![The same photos as two films of the corridor: in one nobody overtook, in the other the stripes are ruled out because in 2 seconds they only get halfway](docs/stories.png)
+
+![How it knows: six photos with what was read from each, camera B set 7 seconds ahead, 6 seconds of walking for the circle, which fits, and 2 for the stripes, which is too fast](docs/proof.png)
 
 One consequence: **clocks can rule an overtake out, but never prove one.** Whenever an overtake fits the times, the plain order fits too. Only a sticker read at the van can prove it, so the page also takes the driver's answer.
 
@@ -97,7 +120,6 @@ lib/state.ts, components   the page
 app/api                    inspect-frame: one photo; naive: the one-prompt baseline
 fixtures                   recorded model answers, never edited by hand
 scripts                    draw the stills, record the model
-*_SPEC.md                  the team's specification, in Russian
 ```
 
 ## Limits
@@ -116,14 +138,14 @@ scripts                    draw the stills, record the model
 | Next.js 16, React 19, zod 4 | MIT |
 | Anthropic TypeScript SDK, TypeScript | Apache-2.0 |
 | sharp, only to save the stills as PNG | Apache-2.0, bundles libvips (LGPL-3.0) |
-| Atkinson Hyperlegible Next and Mono, the page | SIL OFL 1.1 |
+| Barlow and Barlow Condensed, the page | SIL OFL 1.1 |
 | DejaVu Sans Mono and Noto Sans, lettering in the stills | Bitstream Vera license, SIL OFL 1.1 |
-| Camera stills and the corridor model | Our own drawings and renders, MIT |
+| Camera stills, the loading dock and the corridor model | Our own drawings and renders, MIT |
 
 The premise and the numbers of the first venue come from the HackOrbit 2027 Problem 04 brief.
 
 **Shared with [Tacit](https://github.com/nightloom-dev/tacit), our other entry in this hackathon:** the model client and the request checks (`lib/llm/client.ts`, `lib/llm/http.ts`), the retry and parallel helpers in `scripts/record.ts`, the stand-in for the provider in `test/api.test.ts`, and the config files. Here they were changed to carry pictures. The solver, the prompts, the stills and the page were written for Alibi.
 
-**AI tools.** Claude Code wrote the code, the tests, the stills and the corridor model from the team's specification. In the product Claude Opus 5.6 reads the photos and plays the one-prompt baseline. Times, routes and verdicts are plain code.
+**AI tools.** Claude Code wrote the code, the tests, the stills and the 3D renders from the team's specification. In the product Claude Opus 5.6 reads the photos and plays the one-prompt baseline. Times, routes and verdicts are plain code.
 
 Licensed under the [MIT License](./LICENSE).
