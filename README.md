@@ -2,7 +2,7 @@
 
 *Two cameras whose clocks disagree, two cases that look the same from behind. Alibi works out which van took which case, and says so only when the evidence allows it.*
 
-Live: _coming before submission_
+Live: https://alibi-dock.vercel.app
 
 Video: _coming before submission_
 
