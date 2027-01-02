@@ -2,7 +2,7 @@
 
 *Two vans left with two cases that look the same from behind. Alibi says which one took which, and only when the evidence leaves one answer.*
 
-> **Live:** https://alibi-dock.vercel.app · **Demo video:** _coming before submission_
+> **Live:** https://alibi-dock.vercel.app · **Demo video:** https://youtu.be/m03pM17FZQI
 
 ![The Alibi page: “Do not recall the north van”, and the two vans with their doors open, the circle case in the north one and the stripes case in the south one](docs/screen.png)
 
