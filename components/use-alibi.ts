@@ -48,7 +48,7 @@ export function useAlibi(recorded: Recorded) {
   const [cues, setCues] = useState(false)
   const [now, setNow] = useState<number | null>(null)
   const [open, setOpen] = useState<FrameId | null>(null)
-  const { venue, exposure, offset } = view
+  const { venue, exposure } = view
 
   const picture = useCallback(
     (id: FrameId) =>

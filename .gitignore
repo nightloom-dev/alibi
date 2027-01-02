@@ -2,14 +2,12 @@ node_modules/
 .next/
 next-env.d.ts
 *.tsbuildinfo
-.env
-.env.*
+.env*
 !.env.example
 .vercel/
 .claude/
-# organiser material, not ours to redistribute
+
+# The organisers' material is not ours to redistribute
 local/
 *.pdf
 HACKATHON.md
-*.tsbuildinfo
-next-env.d.ts

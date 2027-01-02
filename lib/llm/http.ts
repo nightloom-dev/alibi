@@ -11,7 +11,7 @@ const STATUS = { 'bad-request': 400, 'rate-limited': 429, 'llm-failed': 502, 'no
 const fail = (error: ApiError['error'], detail?: string, status: number = STATUS[error]) =>
   Response.json({ error, detail } satisfies ApiError, { status })
 
-// ponytail: best effort. On serverless every instance counts on its own, and outside a trusted proxy the
+// Best effort. On serverless every instance counts on its own, and outside a trusted proxy the
 // header can be faked. The spending limit at the provider is the real protection.
 const hits = new Map<string, number>()
 let windowEnd = 0
